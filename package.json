@@ -1,0 +1,41 @@
+{
+  "name": "kipu-bank",
+  "version": "1.0.0",
+  "description": "A secure personal vault smart contract for ETH deposits and withdrawals with transaction limits",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:localhost": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "verify:sepolia": "hardhat verify --network sepolia",
+    "node": "hardhat node",
+    "clean": "hardhat clean"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "smart-contract",
+    "defi",
+    "vault",
+    "solidity",
+    "hardhat"
+  ],
+  "author": "KipuBank Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomiclabs/hardhat-ethers": "^2.2.3",
+    "@nomiclabs/hardhat-etherscan": "^3.1.7",
+    "chai": "^4.3.8",
+    "ethers": "^5.7.2",
+    "hardhat": "^2.17.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/YOUR-USERNAME/kipu-bank.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR-USERNAME/kipu-bank/issues"
+  },
+  "homepage": "https://github.com/YOUR-USERNAME/kipu-bank#readme"
+}
